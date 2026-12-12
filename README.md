@@ -10,34 +10,39 @@ project from [boot.dev](https://www.boot.dev).
 - postgreSQL running locally or in a container
 
 **clone the repo:**
-\`\`\`bash
+
+```bash
 git clone github.com/owenchurch/blog-aggregator.git
 cd blog-aggregator
-\`\`\`
+```
 
 **install dependencies:**
-\`\`\`bash
+
+```bash
 npm install
-\`\`\`
+```
 
 **configure environment:**
 ensure your database connection string is configured in your config file (e.g., `~/.gatorconfig.json`):
-\`\`\`json
+
+```json
 {
-"db_url": "postgres://user:password@localhost:5432/gator",
-"current_user_name": "your_user"
+  "db_url": "postgres://user:password@localhost:5432/gator",
+  "current_user_name": "your_user"
 }
-\`\`\`
+```
 
 **run migrations:**
-\`\`\`bash
+
+```bash
 npm run migrate
-\`\`\`
+```
 
 **run:**
-\`\`\`bash
+
+```bash
 npm run start <command>
-\`\`\`
+```
 
 **commands:**
 
