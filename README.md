@@ -12,7 +12,7 @@ project from [boot.dev](https://www.boot.dev).
 **clone the repo:**
 
 ```bash
-git clone github.com/owenchurch/blog-aggregator.git
+git clone https://github.com/owenchurch/blog-aggregator.git
 cd blog-aggregator
 ```
 
@@ -23,7 +23,8 @@ npm install
 ```
 
 **configure environment:**
-ensure your database connection string is configured in your config file (e.g., `~/.gatorconfig.json`):
+
+- ensure your database connection string is configured in your config file (e.g., `~/.gatorconfig.json`):
 
 ```json
 {
